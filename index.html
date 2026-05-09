@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Attend is a secure attendance management portal for educators and organizations." />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <title>Attend | Universal Attendance System</title>
+    <script type="module" crossorigin src="/project-1/assets/index-CROyp5K-.js"></script>
+    <link rel="stylesheet" crossorigin href="/project-1/assets/index-DlbIQ-TY.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-bar">
+        <div class="hero-copy">
+          <p class="eyebrow">Attendance Portal</p>
+          <h1>Attend</h1>
+          <p class="hero-subtitle">A secure, modern attendance management portal for teachers and organizations.</p>
+        </div>
+        <div class="hero-pill" id="sessionBadge" aria-live="polite">Connect with your group</div>
+      </header>
+
+      <main class="page-content">
+        <section class="intro-card" id="introCard">
+          <div class="intro-copy">
+            <h2>Organize every session with confidence</h2>
+            <p>Track members, mark attendance, and preserve records for your class or team—all from a unified and secure dashboard.</p>
+            <form class="connect-panel" id="loginPanel" novalidate>
+              <label for="teacherName">Teacher or Manager Name</label>
+              <input type="text" id="teacherName" placeholder="e.g. Mr. Sharma" autocomplete="name" />
+
+              <label for="collegeName">Organization Name</label>
+              <input type="text" id="collegeName" placeholder="e.g. ABC School or XYZ Company" autocomplete="organization" />
+
+              <div class="grid-two">
+                <div>
+                  <label for="branchSelect">Department / Branch</label>
+                  <select id="branchSelect">
+                    <option value="">Select department</option>
+                    <option>Mathematics</option>
+                    <option>Physics</option>
+                    <option>Chemistry</option>
+                    <option>Biology</option>
+                    <option>Computer Science</option>
+                    <option>Electronics</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                    <option>Electrical Engineering</option>
+                    <option>Architecture</option>
+                    <option>Business</option>
+                    <option>Commerce</option>
+                    <option>Economics</option>
+                    <option>Arts</option>
+                    <option>Literature</option>
+                    <option>History</option>
+                    <option>Geography</option>
+                    <option>Psychology</option>
+                    <option>Law</option>
+                    <option>Medicine</option>
+                    <option>Pharmacy</option>
+                    <option>Management</option>
+                    <option>Data Science</option>
+                    <option>AI / ML</option>
+                    <option>Cybersecurity</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="classSection">Group / Section</label>
+                  <input type="text" id="classSection" placeholder="e.g. Class 10A or Team Alpha" />
+                </div>
+              </div>
+
+              <label for="ipAddress">Device IP Address</label>
+              <div class="connect-row">
+                <input type="text" id="ipAddress" placeholder="e.g. 192.168.0.25" autocomplete="off" />
+                <button type="button" id="loginBtn" class="primary-btn">Login & Connect</button>
+              </div>
+              <p id="loginStatus" class="status-text" role="status">Enter your details and connect to begin attendance.</p>
+            </form>
+          </div>
+          <div class="intro-visual">
+            <div class="dot-grid"></div>
+            <div class="card-visual">
+              <span>ATTENDANCE HUB</span>
+              <div class="metric" id="teacherBadge">Guest</div>
+              <div class="mini-copy">A polished workspace for attendance and session tracking.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="attendance-section hidden" id="attendanceSection">
+          <div class="attendance-panel">
+            <div class="panel-header">
+              <div>
+                <h3>Manage Attendance</h3>
+                <p>Add members and mark attendance in a secure record.</p>
+              </div>
+              <button type="button" id="logoutBtn" class="secondary-btn">Logout</button>
+            </div>
+            <div class="form-grid">
+              <label for="newStudentName">Add New Member</label>
+              <div class="add-row">
+                <input id="newStudentName" type="text" placeholder="e.g. Priya Gupta" />
+                <button type="button" id="addStudentToListBtn" class="primary-btn">Add to List</button>
+              </div>
+            </div>
+            <div class="student-list">
+              <h4>Your Group Members</h4>
+              <div id="studentItems"></div>
+            </div>
+          </div>
+
+          <div class="attendance-summary">
+            <div class="summary-card">
+              <span>Total Members</span>
+              <strong id="totalMembers">0</strong>
+            </div>
+            <div class="summary-card">
+              <span>Present Today</span>
+              <strong id="presentCount">0</strong>
+            </div>
+            <div class="summary-card">
+              <span>Absent Today</span>
+              <strong id="absentCount">0</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-panel hidden" id="tableSection">
+          <h3>Today's Attendance Register</h3>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Member Name</th>
+                  <th>Status</th>
+                  <th>Remarks</th>
+                  <th>Time</th>
+                </tr>
+              </thead>
+              <tbody id="attendanceTable">
+                <tr class="empty-row"><td colspan="5">No attendance recorded yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <p>Attend • Professional attendance tracking for classrooms and teams.</p>
+      </footer>
+      <div class="background-decoration"></div>
+    </div>
+  </body>
+</html>
